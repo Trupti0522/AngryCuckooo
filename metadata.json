@@ -1,0 +1,6 @@
+{
+  "name": "Angry Cuckoo",
+  "description": "An exciting, interactive physics-based slingshot game similar to Angry Birds. Slingshot cuckoos to smash cages, defeat rival egg-stealers, and save the sacred forest!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
